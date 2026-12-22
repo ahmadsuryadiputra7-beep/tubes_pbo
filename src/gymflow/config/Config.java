@@ -13,7 +13,7 @@ public class Config {
     public Config() {
         this(System.getenv().getOrDefault("GYMFLOW_DB_URL", "jdbc:mysql://localhost:3306/tubes_pbo"),
                 System.getenv().getOrDefault("GYMFLOW_DB_USER", "root"),
-                System.getenv().getOrDefault("GYMFLOW_DB_PASSWORD", ""));
+                System.getenv().getOrDefault("GYMFLOW_DB_PASSWORD", "password123"));
     }
 
     public Config(String url, String user, String password) {
